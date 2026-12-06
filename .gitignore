@@ -1,0 +1,12 @@
+# Python 虛擬環境
+.venv/
+
+# Python 快取
+__pycache__/
+*.py[cod]
+
+# 環境變數與機密資料
+.env
+
+# VS Code 個人設定
+.vscode/
